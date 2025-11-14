@@ -1,0 +1,51 @@
+order_id,user_id,order_date,status,total_amount,shipping_address,shipping_city,shipping_state,shipping_zipcode
+1,41,2025-03-26T00:20:38,shipped,1686.5,60127 Davis Greens,West Christopher,Arizona,95461
+2,33,2025-04-12T20:03:09,cancelled,413.83,849 Sonya Viaduct Apt. 770,Port Diane,North Dakota,37988
+3,24,2025-01-29T05:02:37,processing,1087.96,883 Emily Lake,Lake Aaron,Hawaii,11883
+4,50,2025-03-01T17:47:33,cancelled,1838.61,6693 Jillian Cliff Apt. 848,Michaelview,Iowa,79978
+5,39,2025-01-29T02:58:51,shipped,987.43,9042 Hunter Points Apt. 845,Port Williamview,Ohio,75853
+6,8,2025-02-19T17:21:44,shipped,1759.86,9735 Maldonado Radial Apt. 714,South Cynthiabury,Utah,92405
+7,20,2025-02-11T20:58:44,processing,134.68,5880 Wright Course Suite 518,South Lee,Indiana,75698
+8,37,2025-02-27T01:50:34,pending,189.58,373 Jill Well,Jamieborough,Kansas,81581
+9,32,2025-04-01T20:17:25,pending,1956.4,11790 Melanie Landing,Travisshire,Louisiana,64831
+10,35,2025-01-24T14:21:50,processing,274.21,3920 Mendoza Plains Apt. 856,South Tiffany,Vermont,68423
+11,31,2025-05-12T06:02:36,cancelled,346.94,003 Carpenter Islands Suite 942,Joelfort,South Carolina,45471
+12,34,2025-04-05T16:32:06,cancelled,857.8,6365 Dickerson Harbors,Whiteberg,Oregon,90417
+13,14,2025-02-11T08:16:16,cancelled,1515.42,438 Chase Flat,Port Susan,Georgia,62496
+14,45,2025-09-23T11:14:53,processing,1431.63,67288 Floyd Hills,Annashire,Arkansas,52720
+15,26,2024-12-23T00:23:12,shipped,887.43,34717 Green Lake,Mauricechester,Delaware,46519
+16,34,2025-10-17T10:20:09,delivered,259.58,982 Kelly Spring,Hamptonmouth,Colorado,50448
+17,15,2025-07-10T21:38:08,pending,689.4,2256 Sweeney Cliffs Apt. 253,Loganport,Virginia,35559
+18,38,2025-07-07T16:28:17,cancelled,475.62,7598 Gutierrez Ferry Apt. 234,East Garrettville,Connecticut,08862
+19,15,2025-11-13T09:25:28,pending,160.56,006 Dalton River Apt. 164,East Joan,New Hampshire,82615
+20,41,2025-01-02T16:07:02,pending,473.29,200 Dalton Islands,Mcdonaldside,Louisiana,72399
+21,3,2025-05-06T08:07:48,shipped,160.29,829 Welch Roads,Millsside,Maryland,46005
+22,16,2025-05-20T15:11:37,shipped,1344.57,74564 Kevin Alley,West Justin,Ohio,01591
+23,14,2025-08-08T16:21:19,cancelled,281.97,4064 Laura Plaza Suite 368,Fosterburgh,Virginia,97116
+24,37,2025-07-23T10:56:43,cancelled,955.88,3416 Zachary Union Suite 484,Lopezland,Idaho,18408
+25,31,2025-03-07T01:05:55,delivered,397.0,797 Graves Overpass,West Andrew,Arkansas,70620
+26,7,2024-11-23T04:08:59,delivered,721.5,44270 Christopher Bridge,Robinsonchester,Maryland,65826
+27,27,2025-04-07T19:32:48,delivered,1730.39,051 Brian Trail Suite 187,East Paula,Kentucky,50515
+28,4,2025-10-02T05:44:37,pending,140.0,36730 Steven Trail,New Elizabethborough,New Mexico,51504
+29,47,2025-08-06T05:22:39,shipped,1605.16,2088 Jon Route Suite 350,North Joel,Nevada,43035
+30,7,2024-11-20T10:18:58,processing,399.34,9163 Tanya Prairie,Barkerberg,Mississippi,12229
+31,35,2025-02-19T04:08:04,delivered,297.55,1950 Michael Drives,East Tonymouth,Oklahoma,84996
+32,12,2025-09-04T10:48:25,shipped,935.99,3065 John Canyon Suite 784,Lopezburgh,Ohio,46070
+33,5,2025-03-20T06:47:57,delivered,1619.87,9821 Shannon Viaduct Suite 857,Port Danafurt,Washington,24819
+34,36,2025-10-23T11:24:04,pending,120.15,593 Le Shoals,Leefort,Wyoming,72782
+35,35,2025-01-13T10:29:05,pending,1938.6,6511 Bradley Curve Apt. 031,Leeton,Oregon,84616
+36,49,2025-10-05T08:45:05,processing,349.29,789 Williams Forges Apt. 037,South Laurieton,Mississippi,73641
+37,32,2025-08-30T07:35:13,delivered,443.21,0948 Jessica Village Suite 138,North Jessicaside,Missouri,25333
+38,26,2025-01-28T13:52:43,pending,345.97,288 Reese Trafficway,Emilychester,Connecticut,22365
+39,1,2025-09-18T08:09:08,delivered,545.09,685 Amanda Rapid,Mahoneymouth,Oklahoma,43054
+40,30,2025-10-08T16:29:06,shipped,857.54,6593 Nicholas Plaza Suite 577,Smithton,Maine,78588
+41,47,2024-11-20T21:49:29,cancelled,1330.5,0433 Smith View,Samanthahaven,Oklahoma,75299
+42,32,2025-11-09T04:05:51,processing,395.99,07522 Richardson Prairie,East Jonathan,Maryland,12547
+43,14,2025-06-24T03:12:02,pending,1166.77,315 Thompson Views Apt. 940,Millerton,Wyoming,44330
+44,35,2025-03-29T16:49:10,pending,1500.98,1390 Brown Pine Apt. 589,West Wayne,Iowa,20580
+45,4,2024-12-04T04:45:13,pending,1176.66,9981 Ryan Turnpike Suite 225,South Ashleyton,Oklahoma,52823
+46,33,2025-02-24T13:05:33,cancelled,331.71,8622 Hansen Oval,Pearsonborough,Oklahoma,81240
+47,33,2025-08-27T06:47:43,pending,1705.65,14659 Daniel Loop,Diazborough,Massachusetts,45658
+48,5,2025-07-03T05:12:40,cancelled,154.55,2597 Scott Viaduct,East Gina,Georgia,99818
+49,16,2025-08-24T11:51:49,delivered,257.37,03924 Matthew Unions,West Shannontown,Michigan,27896
+50,37,2025-08-28T23:17:45,processing,1166.25,88487 Heather Skyway,South Brandyhaven,Arizona,33984
